@@ -4,6 +4,6 @@ import tailwindcss from '@tailwindcss/vite'
 
 export default defineConfig({
   // Relative base so dist/ works on GitHub Pages, Vercel, Surge, etc.
-  base: './',
+  base: '/solenne-agentic-demo/',
   plugins: [react(), tailwindcss()],
 })
