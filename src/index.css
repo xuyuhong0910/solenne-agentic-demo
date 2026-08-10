@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Fraunces", Georgia, serif;
+
+  --color-ink: #1c1a17;
+  --color-ink-soft: #2f2b26;
+  --color-slate: #6a635b;
+  --color-mute: #9a9288;
+  --color-line: #ebe4da;
+  --color-panel: #fffcf7;
+  --color-canvas: #f7f1e8;
+  --color-accent: #9a7b4f;
+  --color-accent-soft: #f3eadc;
+  --color-success: #2f6b4f;
+  --color-success-soft: #e7f3ec;
+  --color-warn: #b7791f;
+  --color-warn-soft: #f8efd8;
+  --color-danger: #b42318;
+  --color-danger-soft: #f8e6e4;
+  --color-need: #7a3e6b;
+  --color-need-soft: #f5e8f1;
+  --color-competitor: #9a5b2f;
+  --color-competitor-soft: #f6e8dc;
+  --color-hypothesis: #7a746c;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  color: var(--color-ink);
+  background:
+    radial-gradient(circle at top left, rgba(154, 123, 79, 0.08), transparent 28%),
+    var(--color-canvas);
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
